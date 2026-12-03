@@ -1,1 +1,1 @@
-export const cod761WebhookProbe = "local-webhook";
+export const cod761WebhookProbe = "local-webhook-v2";
